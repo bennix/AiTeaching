@@ -103,5 +103,6 @@
       "backgroundColor": "#F4F7FB",
       "sign": true
     }
-  }
+  },
+  "license": "GPL-3.0-only"
 }
