@@ -81,3 +81,11 @@ GitHub Actions 会在推送 `v*` 标签时并行构建安装包并创建 GitHub 
 ## 数据与网络
 
 教师端服务默认监听本机的所有 IPv4 网络接口，以便同一局域网的学生访问。课程数据、学生名单、作答记录和签到记录均保存在教师电脑的应用数据目录；只有调用教师配置的 AI 接口或 SMTP 服务时，相关请求才会发往对应服务。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
